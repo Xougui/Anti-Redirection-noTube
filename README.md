@@ -1,13 +1,14 @@
-# 🛡️ Anti-Redirection Anime-Sama & SmoothPre
+# 🛡️ Anti-Redirection noTube
 
-Un Userscript léger et performant conçu pour bloquer les redirections agressives, les popups malveillantes et les ouvertures d'onglets intempestives sur le site **Anime-Sama** et ses lecteurs vidéo associés (comme **SmoothPre**).
+Un Userscript léger et performant conçu pour bloquer les redirections agressives, les popups malveillantes, les redirections publicitaires et les ouvertures d'onglets intempestives lors de l'utilisation du site de conversion **noTube**.
 
 ---
 
 ## ✨ Fonctionnalités
 
-* **⚡ Blocage intelligent & Sélectif :** Analyse les URL avant ouverture. Les fonctionnalités et liens légitimes du site restent totalement intacts, seules les requêtes vers des domaines publicitaires ou suspects sont interceptées.
+* **⚡ Blocage intelligent & Sélectif :** Analyse les URL avant ouverture. Les fonctionnalités et téléchargements légitimes du site restent totalement intacts (notamment les téléchargements MP3/MP4), seules les requêtes vers des domaines publicitaires ou suspects sont interceptées.
 * **🎯 Surcharge de `window.open` par Proxy :** Utilise un proxy JavaScript pour intercepter et neutraliser les scripts publicitaires cachés qui tentent de contourner le bloqueur natif de votre navigateur.
+* **🧹 Nettoyage de l'interface :** Supprime les fausses fenêtres modales, les popups trompeuses ("Cliquez sur Plus pour continuer") et les iframes malveillantes injectées en arrière-plan.
 * **🪶 Ultra-léger :** Écrit en JavaScript natif (Vanilla JS), sans aucune dépendance externe, garantissant un impact nul sur les performances de votre navigateur.
 
 ---
@@ -28,25 +29,25 @@ Choisissez l'une des deux méthodes ci-dessous :
 #### 🚀 Méthode 1 : Installation automatique (Recommandée)
 
 Cliquez simplement sur le lien ci-dessous. Votre extension devrait intercepter le script et vous proposer l'installation immédiate :
-👉 **[Installer Anti-Redirection Anime-Sama](https://github.com/Xougui/Anti-Redirection-Anime-Sama/raw/refs/heads/master/anti-redirection.user.js)**
+👉 **[Installer Anti-Redirection noTube](https://github.com/Xougui/Anti-Redirection-noTube/raw/refs/heads/main/anti-redirection.user.js)**
 
 #### 🔧 Méthode 2 : Importation manuelle
 
 Si votre navigateur télécharge le fichier au lieu de l'installer automatiquement :
 
-1. Copiez ce lien : `https://github.com/Xougui/Anti-Redirection-Anime-Sama/raw/refs/heads/master/anti-redirection.user.js`
+1. Copiez ce lien : `https://github.com/Xougui/Anti-Redirection-noTube/raw/refs/heads/main/anti-redirection.user.js`
 2. Ouvrez le **Tableau de bord** de Tampermonkey.
 3. Allez dans l'onglet **Utilitaires** (Utilities).
 4. Dans la section **"Importer à partir d'une URL"**, collez le lien et cliquez sur **Installer**. (Voir ci-dessous)
 
 ![Procédure d'aide à l'installation](https://github.com/Xougui/Anti-Redirection-Anime-Sama/blob/master/img/aide.png?raw=true)
 
-#### 🐛 Cela ne marche pas?
+#### 🐛 Cela ne marche pas ?
 
-1. Vérifiez que l'extention est bien présente et activée.
-2. Rachargez la page.
+1. Vérifiez que l'extension est bien présente et activée.
+2. Rechargez la page.
 3. Videz votre cache.
-4. Reportez un bug ici : <https://github.com/Xougui/Anti-Redirection-Anime-Sama/issues/new>
+4. Reportez un bug ici : <https://github.com/Xougui/Anti-Redirection-noTube/issues/new>
 
 ---
 
